@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "marketplace-skill": {
+      "source": {
+        "source": "github",
+        "repo": "maverickmaltin/marketplace-skill"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "marketplace-agent@marketplace-skill": true
+  }
+}
